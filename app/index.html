@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKu — Anggaran Rumah Tangga</title>
+<meta name="description" content="Anggaran rumah tangga yang bisa dipakai: pemasukan, pengeluaran per kategori, tabungan, dan rencana 50/30/20 — semua tersimpan di peramban Anda.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='8' fill='%23b4552d'/%3E%3Cpath d='M8 14 h24 v16 a2 2 0 0 1 -2 2 H10 a2 2 0 0 1 -2 -2 Z' fill='%23faf5ec'/%3E%3Ccircle cx='28' cy='22' r='3' fill='%23b4552d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="DompetKu — beranda">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#b4552d"/><path d="M8 14 h24 v16 a2 2 0 0 1 -2 2 H10 a2 2 0 0 1 -2 -2 Z" fill="#faf5ec"/><circle cx="28" cy="22" r="3" fill="#b4552d"/></svg>
+      <span class="brand-text"><strong>DompetKu</strong><small>Anggaran Rumah Tangga</small></span>
+    </a>
+    <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Beranda</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+      <a href="#/rencana" data-route="rencana">Rencana &amp; Tabungan</a>
+      <a href="#/panduan" data-route="panduan">Panduan</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>DompetKu</strong> — anggaran rumah tangga untuk keluarga contoh (Keluarga Budi Santoso, Jakarta, November 2026). Semua angka bisa diubah: tambah transaksi, ubah anggaran, tambah tabungan — perubahan tersimpan di peramban Anda dan tidak dikirim ke mana pun. <a href="#/panduan">Pelajari cara memakai DompetKu →</a></p>
+    <p class="fine">Bukan penasihat keuangan. Angka contoh bukan saran investasi; sesuaikan dengan penghasilan dan kebutuhan keluarga Anda.</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
